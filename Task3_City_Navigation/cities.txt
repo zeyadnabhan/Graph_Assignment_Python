@@ -1,0 +1,10 @@
+Cairo Giza 20
+Cairo Alex 220
+Cairo Suez 140
+Giza Fayoum 100
+Alex Tanta 120
+Cairo Tanta 95
+Tanta Mansoura 60
+Suez Ismailia 90
+Ismailia PortSaid 80
+Mansoura PortSaid 110
