@@ -28,3 +28,9 @@ python Task3_City_Navigation/main.py
 `graph.txt`: first line is `vertices edges`, then one edge per line (`0 1`).
 
 `cities.txt`: one road per line (`Cairo Giza 20`). City names are written without spaces.
+
+## Tests
+
+```
+python test_graphs.py
+```
